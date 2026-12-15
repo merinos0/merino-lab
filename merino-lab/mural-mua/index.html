@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El mural que canta</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<main>
+<header><small>CUADERNO DE FÍSICA / 01</small><h1>El mural que canta.</h1><p>Una brocha de luz acelera por una pared. Coloca cuatro marcas para que las toque con un segundo de diferencia, empezando en t = 1 s.</p></header>
+<section class="controles">
+<label for="aceleracion">Aceleración: <output id="valor">2.0</output> m/s²</label>
+<input id="aceleracion" type="range" min="0.5" max="3" step="0.5" value="2">
+<p>Parte del reposo. La pared mide 25 metros.</p>
+</section>
+<section class="pared" aria-label="Pared de 25 metros">
+<div id="regla"></div><div id="marcas"></div><div id="brocha"></div>
+</section>
+<div class="numeros"><span>0 m</span><span>5</span><span>10</span><span>15</span><span>20</span><span>25 m</span></div>
+<div id="entradas" class="entradas"></div>
+<div class="acciones"><button id="probar">Probar recorrido</button><button id="reiniciar">Reiniciar</button></div>
+<p id="resultado" role="status" aria-live="polite">Ajusta las marcas y prueba tu solución.</p>
+<table><thead><tr><th>Marca</th><th>Distancia</th><th>Tiempo de llegada</th><th>Objetivo</th></tr></thead><tbody id="tabla"></tbody></table>
+<aside><strong>La pista:</strong> x = ½at². Si la velocidad aumenta, las marcas no pueden estar separadas por la misma distancia.</aside>
+<footer>Experimento de movimiento uniformemente acelerado · Física</footer>
+</main>
+<script src="mural.js"></script>
+</body>
+</html>
